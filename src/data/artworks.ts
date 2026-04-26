@@ -62,7 +62,7 @@ export const artists: Artist[] = [
     id: "artist-3",
     name: "Fatima Afzal Khan",
     bio: "A classically trained painter from Charsadda, Fatima spent five years mastering Renaissance techniques before developing her signature style — intimate portraits that blend old-world mastery with contemporary emotional depth.",
-    avatar: "/avatars/artist-fak.jpg",
+    avatar: "/avatars/artist-fatima.jpg",
     location: "Charsadda, KPK, Pakistan",
     specialty: "Portrait & Figure Painting",
     followers: 9800,
