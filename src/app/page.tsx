@@ -36,10 +36,10 @@ export default function HomePage() {
           paddingBottom: 80,
         }}>
           <div className="fade-up">
-            <div className="badge badge-gold" style={{ marginBottom: 20 }}>
+            {/* <div className="badge badge-gold" style={{ marginBottom: 20 }}>
               <Star size={10} fill="var(--gold)" />
               Trusted by 50,000+ collectors worldwide
-            </div>
+            </div> */}
             <h1 style={{
               fontFamily: "'Playfair Display', serif",
               fontSize: "clamp(40px, 5vw, 72px)",
@@ -74,9 +74,9 @@ export default function HomePage() {
               paddingTop: 32, borderTop: "1px solid var(--border)",
             }}>
               {[
-                { value: "12K+", label: "Artworks" },
-                { value: "3.2K+", label: "Artists" },
-                { value: "50K+", label: "Collectors" },
+                { value: "10+", label: "Artworks" },
+                { value: "6+", label: "Artists" },
+                { value: "6+", label: "Collectors" },
               ].map((s) => (
                 <div key={s.label}>
                   <div style={{ fontSize: 28, fontWeight: 700, fontFamily: "'Playfair Display',serif" }} className="gold-text">
@@ -122,15 +122,15 @@ export default function HomePage() {
               ))}
             </div>
 
-            <div className="glass pulse-glow" style={{
-              position: "absolute", bottom: -20, left: -20,
+            {/* <div className="glass pulse-glow" style={{
+              position: "absolute", bottom: -20, left: -10,
               padding: "14px 18px", borderRadius: 14,
             }}>
               <p style={{ fontSize: 11, color: "var(--text-muted)", marginBottom: 2 }}>Starting from</p>
               <p className="gold-text" style={{ fontSize: 22, fontWeight: 700, fontFamily: "'Playfair Display',serif" }}>
                 $299
               </p>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>
@@ -237,7 +237,7 @@ export default function HomePage() {
                     {artist.specialty}
                   </p>
                   <div style={{ display: "flex", justifyContent: "center", gap: 20 }}>
-                    <div>
+                    {/* <div>
                       <div style={{ fontSize: 15, fontWeight: 700 }} className="gold-text">
                         {artist.followers.toLocaleString()}
                       </div>
@@ -248,7 +248,7 @@ export default function HomePage() {
                         {artist.sales}
                       </div>
                       <div style={{ fontSize: 11, color: "var(--text-muted)" }}>Sales</div>
-                    </div>
+                    </div> */}
                   </div>
                 </div>
               </Link>

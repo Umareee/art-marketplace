@@ -82,7 +82,7 @@ export default function LoginPage() {
                   textTransform: "capitalize",
                 }}
               >
-                {r === "artist" ? "🎨 Artist" : "🖼 Buyer"}
+                {r === "artist" ? "Artist" : "Buyer"}
               </button>
             ))}
           </div>

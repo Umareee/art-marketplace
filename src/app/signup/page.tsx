@@ -118,7 +118,7 @@ export default function SignupPage() {
                   transition: "all 0.2s", textTransform: "capitalize",
                 }}
               >
-                {r === "artist" ? "🎨 I'm an Artist" : "🖼 I'm a Buyer"}
+                {r === "artist" ? "I'm an Artist" : "I'm a Buyer"}
               </button>
             ))}
           </div>

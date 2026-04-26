@@ -66,7 +66,7 @@ export default function ArtistProfilePage() {
                 {artist.bio}
               </p>
 
-              <div style={{ display: "flex", gap: 32 }}>
+              {/* <div style={{ display: "flex", gap: 32 }}>
                 {[
                   { icon: Users, value: artist.followers.toLocaleString(), label: "Followers" },
                   { icon: ShoppingBag, value: artist.sales, label: "Sales" },
@@ -81,7 +81,7 @@ export default function ArtistProfilePage() {
                     </div>
                   </div>
                 ))}
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
