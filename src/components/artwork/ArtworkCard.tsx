@@ -162,12 +162,12 @@ export default function ArtworkCard({ artwork, size = "md" }: Props) {
             marginTop: 10, display: "flex", alignItems: "center", gap: 10,
             color: "var(--text-muted)", fontSize: 11,
           }}>
-            <span style={{ display: "flex", alignItems: "center", gap: 3 }}>
+            {/* <span style={{ display: "flex", alignItems: "center", gap: 3 }}>
               <Heart size={10} /> {artwork.likes.toLocaleString()}
             </span>
             <span style={{ display: "flex", alignItems: "center", gap: 3 }}>
               <Eye size={10} /> {artwork.views.toLocaleString()}
-            </span>
+            </span> */}
           </div>
         </div>
       </div>

@@ -82,9 +82,10 @@ export default function ArtworkDetailPage() {
                 }}
               >
                 <Heart size={13} fill={liked ? "#ef4444" : "none"} />
-                {liked ? "Liked" : "Like"} · {artwork.likes.toLocaleString()}
+                {liked ? "Liked" : "Like"} 
+                {/* · {artwork.likes.toLocaleString()} */}
               </button>
-              <button style={{
+              {/* <button style={{
                 display: "flex", alignItems: "center", gap: 6,
                 padding: "8px 16px", borderRadius: 8,
                 border: "1px solid var(--border)",
@@ -92,7 +93,7 @@ export default function ArtworkDetailPage() {
                 color: "var(--text-muted)", fontSize: 13,
               }}>
                 <Eye size={13} /> {artwork.views.toLocaleString()} views
-              </button>
+              </button> */}
               <button style={{
                 display: "flex", alignItems: "center", gap: 6,
                 padding: "8px 16px", borderRadius: 8,

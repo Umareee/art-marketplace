@@ -81,12 +81,12 @@ export default function ArtistsPage() {
                 </div>
 
                 <div style={{
-                  display: "flex", justifyContent: "space-between",
+                  display: "flex", justifyContent: "center",
                   paddingTop: 16, borderTop: "1px solid var(--border)",
                 }}>
                   {[
-                    { value: artist.followers.toLocaleString(), label: "Followers" },
-                    { value: artist.sales, label: "Sales" },
+                    // { value: artist.followers.toLocaleString(), label: "Followers" },
+                    // { value: artist.sales, label: "Sales" },
                     { value: `${artist.joinedYear}`, label: "Joined" },
                   ].map((s) => (
                     <div key={s.label} style={{ textAlign: "center" }}>
