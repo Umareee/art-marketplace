@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎨 Art Marketplace
 
-## Getting Started
+A modern online marketplace for discovering and exploring artwork and artists.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🛠️ What's This Built With?
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Here's a simple breakdown of the tools and technologies used to build this app
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 🏗️ The Framework — **Next.js**
+Think of this as the backbone of the app. It handles all the pages you see, makes the site load fast, and takes care of navigation when you click around.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### ⚛️ The UI Library — **React**
+React is what makes the interface interactive. Every button, card, and panel you see on screen is built as a small reusable "component" using React.
 
-## Learn More
+### 🎨 Styling — **Tailwind CSS**
+This is what makes everything look good. Tailwind is a styling tool that lets us quickly apply colors, spacing, fonts, and layouts without writing a lot of custom design code.
 
-To learn more about Next.js, take a look at the following resources:
+### ✨ Animations — **Framer Motion**
+Framer Motion adds smooth animations and transitions to the app — like things fading in, sliding, or bouncing when you interact with them.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 🗂️ State Management — **Zustand**
+Zustand keeps track of information across the app — for example, what's in your cart or what filters you've selected — so the app always stays in sync.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 🖼️ Icons — **Lucide React**
+A clean icon library used for all the small icons throughout the app (like hearts, shopping bags, search symbols, etc.).
 
-## Deploy on Vercel
+### 🔷 Language — **TypeScript**
+The app is written in TypeScript, which is just JavaScript but with extra safety rules. It helps catch mistakes while coding so fewer bugs end up in the final product.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚀 Running the App Locally
+
+If you want to run this on your own computer:
+
+1. Install dependencies: `npm install`
+2. Start the app: `npm run dev`
+3. Open your browser and go to: `http://localhost:3000`
